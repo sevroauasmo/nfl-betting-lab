@@ -166,5 +166,11 @@
  "2026_12_CHI_DET": "no_trigger",
  "2026_12_KC_BUF": "no_trigger",
  "2026_12_PHI_DAL": "no_trigger",
- "2026_12_DEN_PIT": "no_trigger"
+ "2026_12_DEN_PIT": "no_trigger",
+ "2026_12_ATL_MIN": "waiting",
+ "2026_12_BAL_HOU": "waiting",
+ "2026_12_NO_CIN": "waiting",
+ "2026_12_NYG_IND": "waiting",
+ "2026_12_NYJ_MIA": "waiting",
+ "2026_12_TEN_JAX": "waiting"
 }
