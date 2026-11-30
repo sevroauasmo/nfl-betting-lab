@@ -146,5 +146,31 @@
    }
   ],
   "kind": "inactive"
+ },
+ "2026_12_LV_CLE|LV": {
+  "first_seen": "2026-11-30T00:10:26+00:00",
+  "players": [
+   {
+    "player": "Brock Bowers",
+    "ts": 0.241,
+    "kind": "inactive",
+    "published": "2026-11-29T23:56:50Z",
+    "headline": "Bowers (ankle/quadriceps) is inactive for Sunday's game at Cleveland."
+   }
+  ],
+  "kind": "inactive"
+ },
+ "2026_12_LV_CLE|CLE": {
+  "first_seen": "2026-11-30T00:10:34+00:00",
+  "players": [
+   {
+    "player": "Denzel Boston",
+    "ts": 0.189,
+    "kind": "inactive",
+    "published": "2026-11-29T23:58:00+00:00",
+    "headline": "ESPN injury status changed to Out (inactive list)"
+   }
+  ],
+  "kind": "inactive"
  }
 }
