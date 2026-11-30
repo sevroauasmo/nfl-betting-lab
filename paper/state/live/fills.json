@@ -773,140 +773,140 @@
   "filled": 19.0,
   "cost": 9.31,
   "fee": 0.3324,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 9.3576
  },
  "01a229c9-f8c0-7859-90c1-5e5822159ea3": {
   "filled": 22.0,
   "cost": 9.46,
   "fee": 0.3775,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 12.1625
  },
  "01a229c9-f8c0-72fc-8441-522758179b03": {
   "filled": 16.0,
   "cost": 9.12,
   "fee": 0.2746,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 6.6054
  },
  "01a229c9-f8c0-7ab9-bb78-ebd01eb7363d": {
   "filled": 21.0,
   "cost": 9.24,
   "fee": 0.3623,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.6023
  },
  "01a229c9-fca8-7201-92b0-11b561697995": {
   "filled": 17.0,
   "cost": 9.18,
   "fee": 0.2956,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 7.5244
  },
  "01a229c9-fca8-71c1-a606-47c85d0259ab": {
   "filled": 18.0,
   "cost": 9.36,
   "fee": 0.3145,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.6745
  },
  "01a229c9-fca8-722b-8297-2289fcd36e2c": {
   "filled": 19.0,
   "cost": 9.31,
   "fee": 0.3324,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 9.3576
  },
  "01a229c9-fca8-7e9b-b2fd-1120c51fb368": {
   "filled": 18.0,
   "cost": 9.36,
   "fee": 0.3145,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 8.3255
  },
  "01a229c9-fca8-7da7-9bee-54f0d952c60e": {
   "filled": 17.0,
   "cost": 9.35,
   "fee": 0.2946,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.6446
  },
  "01a229ca-0090-7f29-b3b2-d659f31ea86c": {
   "filled": 19.0,
   "cost": 9.31,
   "fee": 0.3324,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 9.3576
  },
  "01a229ca-1800-73c8-8bf9-426374ad6279": {
   "filled": 21.0,
   "cost": 9.24,
   "fee": 0.3623,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.6023
  },
  "01a229ca-1800-700b-b8be-222953cc1adf": {
   "filled": 18.0,
   "cost": 9.36,
   "fee": 0.3145,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.6745
  },
  "01a229ca-1800-7f52-ac53-ddabb45dcde0": {
   "filled": 17.0,
   "cost": 9.35,
   "fee": 0.2946,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.6446
  },
  "01a229ca-1800-796c-847f-9ea80cedc70e": {
   "filled": 22.0,
   "cost": 9.46,
   "fee": 0.3775,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.8375
  },
  "01a229ca-1800-7e40-a441-55cbb83a0483": {
   "filled": 17.0,
   "cost": 9.52,
   "fee": 0.2933,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.8133
  },
  "01a229ca-1be8-7bfc-b1e0-34ce0d60cbf1": {
   "filled": 19.0,
   "cost": 9.31,
   "fee": 0.3324,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.6424
  },
  "01a229ca-1be8-73a3-90ee-08c9f31ebc6c": {
   "filled": 18.0,
   "cost": 9.36,
   "fee": 0.3145,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.6745
  },
  "01a229ca-1be8-73d8-939a-100ce529430b": {
   "filled": 18.0,
   "cost": 9.54,
   "fee": 0.3139,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.8539
  },
  "01a229ca-1be8-792e-bf03-f4f78097eb57": {
   "filled": 23.0,
   "cost": 9.89,
   "fee": 0.0,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.89
  },
  "01a229ca-1be8-78db-a543-9ad9a2d9f1e8": {
   "filled": 16.0,
   "cost": 9.12,
   "fee": 0.0515,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.1715
  }
 }
