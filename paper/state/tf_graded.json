@@ -178,5 +178,12 @@
  "2026_12_SEA_SF": "no_trigger",
  "2026_12_WAS_ARI": "no_trigger",
  "2026_12_CAR_TB": "no_trigger",
- "2026_13_KC_LA": "no_trigger"
+ "2026_13_KC_LA": "no_trigger",
+ "2026_13_CIN_CLE": "waiting",
+ "2026_13_DET_ATL": "waiting",
+ "2026_13_GB_NO": "waiting",
+ "2026_13_JAX_CHI": "waiting",
+ "2026_13_LAC_TB": "waiting",
+ "2026_13_SF_NYG": "waiting",
+ "2026_13_WAS_TEN": "waiting"
 }
