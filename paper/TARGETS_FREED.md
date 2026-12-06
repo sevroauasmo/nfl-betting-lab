@@ -1,6 +1,6 @@
 # Paper test: surprise inactive -> teammates' receiving unders
 
-_Updated 2026-12-06 18:45 UTC. Prices snapshotted ~T-85 (after inactives); nothing is actually bet._
+_Updated 2026-12-06 18:50 UTC. Prices snapshotted ~T-85 (after inactives); nothing is actually bet._
 
 Games snapshotted: 187 (62 rebuilt after the fact from 1-minute Kalshi candles / odds history) · graded: 27 with a trigger, 153 without · pending: 0
 
