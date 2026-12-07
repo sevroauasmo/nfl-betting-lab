@@ -179,11 +179,16 @@
  "2026_12_WAS_ARI": "no_trigger",
  "2026_12_CAR_TB": "no_trigger",
  "2026_13_KC_LA": "no_trigger",
- "2026_13_CIN_CLE": "waiting",
- "2026_13_DET_ATL": "waiting",
- "2026_13_GB_NO": "waiting",
- "2026_13_JAX_CHI": "waiting",
- "2026_13_LAC_TB": "waiting",
- "2026_13_SF_NYG": "waiting",
- "2026_13_WAS_TEN": "waiting"
+ "2026_13_CIN_CLE": "graded",
+ "2026_13_DET_ATL": "no_trigger",
+ "2026_13_GB_NO": "no_trigger",
+ "2026_13_JAX_CHI": "no_trigger",
+ "2026_13_LAC_TB": "no_trigger",
+ "2026_13_SF_NYG": "no_trigger",
+ "2026_13_WAS_TEN": "no_trigger",
+ "2026_13_BUF_NE": "no_trigger",
+ "2026_13_CAR_MIN": "no_trigger",
+ "2026_13_HOU_PIT": "no_trigger",
+ "2026_13_MIA_DEN": "no_trigger",
+ "2026_13_PHI_ARI": "no_trigger"
 }
