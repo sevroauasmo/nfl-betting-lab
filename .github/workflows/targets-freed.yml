@@ -23,6 +23,7 @@ jobs:
       ALERTS_FILE: ${{ github.workspace }}/../alerts.jsonl
     steps:
       - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }   # branch tip when the job STARTS; default is the commit at dispatch, stale if queued
       - uses: astral-sh/setup-uv@v6
       - name: Trade (inactive news -> Kalshi NO orders)
         env:
@@ -44,7 +45,7 @@ jobs:
           git add paper/state/live paper/LIVE.md 2>/dev/null || git add paper/state/live
           git diff --cached --quiet && exit 0
           git commit -m "live-trader: $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep $((i * 5)); done; exit 1
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done; exit 1
 
   paper:
     runs-on: ubuntu-latest
@@ -52,6 +53,7 @@ jobs:
     concurrency: { group: targets-freed-paper, cancel-in-progress: false }
     steps:
       - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }   # branch tip when the job STARTS; default is the commit at dispatch, stale if queued
       - uses: astral-sh/setup-uv@v6
       - name: Snapshot (after inactives, before kickoff), grade finished games, summarize
         env:
@@ -64,4 +66,4 @@ jobs:
           git add paper/state/tf paper/state/tf_bets.csv paper/state/tf_graded.json paper/state/games.csv paper/TARGETS_FREED.md
           git diff --cached --quiet && exit 0
           git commit -m "targets-freed: $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep $((i * 5)); done; exit 1
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done; exit 1

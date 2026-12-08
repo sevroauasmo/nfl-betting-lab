@@ -65,6 +65,22 @@ def get(url, **params):
     return None
 
 
+def fetch_parquet(url, tries=4):
+    """GitHub release downloads sometimes time out or return an error page instead of the file
+    (2026-11-30: 'Parquet magic bytes not found'). Retry until the bytes are a real parquet file."""
+    err = None
+    for a in range(tries):
+        try:
+            r = requests.get(url, timeout=60)
+            if r.status_code == 200 and r.content[:4] == b"PAR1" and r.content[-4:] == b"PAR1":
+                return pd.read_parquet(io.BytesIO(r.content))
+            err = f"HTTP {r.status_code}, {len(r.content)} bytes, not parquet"
+        except requests.RequestException as e:
+            err = repr(e)
+        time.sleep(3 * (a + 1))
+    raise RuntimeError(f"{url.rsplit('/', 1)[-1]}: {err}")
+
+
 def norm(s):
     s = re.sub(r"\([^)]*\)", "", str(s).lower())
     return re.sub(r"\s+(jr|sr|ii|iii|iv|v)$", "", re.sub(r"[^a-z ]", "", s)).strip()
@@ -202,7 +218,7 @@ _nv = {}
 
 def nflverse(season):
     if season not in _nv:
-        rd = lambda url: pd.read_parquet(io.BytesIO(S.get(url, timeout=120).content))  # noqa: E731
+        rd = fetch_parquet
         _nv[season] = {"rosters": rd(f"{NV}/weekly_rosters/roster_weekly_{season}.parquet"),
                        "injuries": rd(f"{NV}/injuries/injuries_{season}.parquet"),
                        "stats": rd(f"{NV}/stats_player/stats_player_week_{season}.parquet"),

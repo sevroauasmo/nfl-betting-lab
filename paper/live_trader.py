@@ -20,7 +20,6 @@ Alerts: triggers, orders, failures and settled results go to $ALERTS_FILE (JSON 
 as GitHub issues/comments.
 """
 import base64
-import io
 import json
 import math
 import os
@@ -35,7 +34,7 @@ import pandas as pd
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from targets_freed import ALIAS, K, NV, SERIES, fee, get, norm, schedule  # noqa: E402
+from targets_freed import ALIAS, K, NV, SERIES, fee, fetch_parquet, get, norm, schedule  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 LIVE = ROOT / "state" / "live"
@@ -91,22 +90,6 @@ def signed(method, path, body=None):
 
 # ------------------------------------------------------------------ candidates + trigger detection
 _nv = {}
-
-
-def fetch_parquet(url, tries=4):
-    """GitHub release downloads sometimes time out or return an error page instead of the file
-    (2026-11-30: 'Parquet magic bytes not found'). Retry until the bytes are a real parquet file."""
-    err = None
-    for a in range(tries):
-        try:
-            r = requests.get(url, timeout=60)
-            if r.status_code == 200 and r.content[:4] == b"PAR1" and r.content[-4:] == b"PAR1":
-                return pd.read_parquet(io.BytesIO(r.content))
-            err = f"HTTP {r.status_code}, {len(r.content)} bytes, not parquet"
-        except requests.RequestException as e:
-            err = repr(e)
-        time.sleep(3 * (a + 1))
-    raise RuntimeError(f"{url.rsplit('/', 1)[-1]}: {err}")
 
 
 def nflverse(season):
