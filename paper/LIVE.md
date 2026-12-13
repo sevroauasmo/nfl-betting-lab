@@ -1,6 +1,6 @@
 # Live trades: surprise-inactive receiver unders
 
-_Updated 2026-12-13 20:05 UTC · exchange: **live** · real fills and settlements from Kalshi._
+_Updated 2026-12-13 20:10 UTC · exchange: **live** · real fills and settlements from Kalshi._
 
 **Settled:** 103 bets, 49-54, P&L **$-75.50** on $892.50 risked (-8.5%). **Open:** 18 filled bets, $171.30 at risk. **Unfilled:** 0 of 121 orders.
 
