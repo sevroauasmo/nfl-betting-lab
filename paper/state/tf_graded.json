@@ -192,5 +192,14 @@
  "2026_13_MIA_DEN": "no_trigger",
  "2026_13_PHI_ARI": "no_trigger",
  "2026_13_DAL_SEA": "no_trigger",
- "2026_14_MIN_NE": "no_trigger"
+ "2026_14_MIN_NE": "no_trigger",
+ "2026_14_ATL_CLE": "no_trigger",
+ "2026_14_CHI_MIA": "graded",
+ "2026_14_DEN_NYJ": "no_trigger",
+ "2026_14_HOU_WAS": "no_trigger",
+ "2026_14_IND_PHI": "no_trigger",
+ "2026_14_KC_CIN": "no_trigger",
+ "2026_14_NO_CAR": "no_trigger",
+ "2026_14_TB_BAL": "graded",
+ "2026_14_TEN_DET": "graded"
 }
