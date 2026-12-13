@@ -174,5 +174,18 @@
    }
   ],
   "kind": "inactive"
+ },
+ "2026_14_TEN_DET|DET": {
+  "first_seen": "2026-12-13T16:40:32+00:00",
+  "players": [
+   {
+    "player": "Jahmyr Gibbs",
+    "ts": 0.168,
+    "kind": "inactive",
+    "published": "2026-12-13T16:32:00+00:00",
+    "headline": "ESPN injury status changed to Out (inactive list)"
+   }
+  ],
+  "kind": "inactive"
  }
 }
