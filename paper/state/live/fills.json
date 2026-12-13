@@ -920,8 +920,8 @@
   "filled": 17.0,
   "cost": 9.52,
   "fee": 0.2933,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 7.1867
  },
  "01a27047-2340-7246-b738-c0b551038b08": {
   "filled": 22.0,
@@ -934,15 +934,15 @@
   "filled": 22.0,
   "cost": 9.46,
   "fee": 0.3775,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 12.1625
  },
  "01a27047-2340-7773-89bd-f20fd44a2cb0": {
   "filled": 21.0,
   "cost": 9.24,
   "fee": 0.3623,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 11.3977
  },
  "01a27047-2340-79f6-9916-985887eedf6d": {
   "filled": 17.0,
