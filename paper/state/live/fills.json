@@ -948,36 +948,36 @@
   "filled": 17.0,
   "cost": 9.18,
   "fee": 0.2956,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.4756
  },
  "01a27047-2340-759e-a94d-23455642b42d": {
   "filled": 18.0,
   "cost": 9.18,
   "fee": 0.3149,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 8.5051
  },
  "01a27047-2728-77a0-b533-609f3b19dae0": {
   "filled": 20.0,
   "cost": 9.4,
   "fee": 0.3488,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.7488
  },
  "01a27047-2728-7568-9636-cf05076a6dfd": {
   "filled": 17.0,
   "cost": 9.35,
   "fee": 0.2946,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 7.3554
  },
  "01a27047-2728-7cf0-be39-911d4553c82e": {
   "filled": 20.0,
   "cost": 9.4,
   "fee": 0.0002,
-  "result": null,
-  "pnl": null
+  "result": "no",
+  "pnl": 10.5998
  },
  "01a27050-3390-7198-a978-f5ecfd975dbf": {
   "filled": 16.0,
@@ -997,15 +997,15 @@
   "filled": 21.0,
   "cost": 9.24,
   "fee": 0.3623,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.6023
  },
  "01a27050-3390-7f31-a28c-d61c25f5d517": {
   "filled": 18.0,
   "cost": 9.36,
   "fee": 0.3145,
-  "result": null,
-  "pnl": null
+  "result": "yes",
+  "pnl": -9.6745
  },
  "01a27050-3390-7634-b037-097efb84f2ad": {
   "filled": 9.0,
