@@ -973,8 +973,8 @@
   "pnl": null
  },
  "01a27047-2728-7cf0-be39-911d4553c82e": {
-  "filled": 0.01,
-  "cost": 0.0047,
+  "filled": 20.0,
+  "cost": 9.4,
   "fee": 0.0002,
   "result": null,
   "pnl": null
