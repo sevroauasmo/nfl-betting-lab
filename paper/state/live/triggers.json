@@ -182,8 +182,21 @@
     "player": "Jahmyr Gibbs",
     "ts": 0.168,
     "kind": "inactive",
-    "published": "2026-12-13T16:33:00+00:00",
-    "headline": "ESPN injury status changed to Out (inactive list)"
+    "published": "2026-12-13T16:33:10Z",
+    "headline": "Gibbs (ankle) is listed as inactive Sunday against the Titans."
+   }
+  ],
+  "kind": "inactive"
+ },
+ "2026_14_TB_BAL|TB": {
+  "first_seen": "2026-12-13T16:50:27+00:00",
+  "players": [
+   {
+    "player": "Chris Godwin Jr.",
+    "ts": 0.158,
+    "kind": "inactive",
+    "published": "2026-12-13T16:36:42Z",
+    "headline": "Godwin (shoulder) is listed as inactive Sunday at Baltimore, Scott Smith of the Buccaneers' official site reports."
    }
   ],
   "kind": "inactive"
