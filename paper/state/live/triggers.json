@@ -200,5 +200,18 @@
    }
   ],
   "kind": "inactive"
+ },
+ "2026_14_LAC_LV|LAC": {
+  "first_seen": "2026-12-13T19:55:25+00:00",
+  "players": [
+   {
+    "player": "Tre Harris",
+    "ts": 0.158,
+    "kind": "inactive",
+    "published": "2026-12-13T19:44:00+00:00",
+    "headline": "ESPN injury status changed to Out (inactive list)"
+   }
+  ],
+  "kind": "inactive"
  }
 }
