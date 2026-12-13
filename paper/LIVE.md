@@ -1,8 +1,8 @@
 # Live trades: surprise-inactive receiver unders
 
-_Updated 2026-12-13 19:55 UTC · exchange: **live** · real fills and settlements from Kalshi._
+_Updated 2026-12-13 20:00 UTC · exchange: **live** · real fills and settlements from Kalshi._
 
-**Settled:** 102 bets, 49-53, P&L **$-70.31** on $887.31 risked (-7.9%). **Open:** 19 filled bets, $176.50 at risk. **Unfilled:** 0 of 121 orders.
+**Settled:** 103 bets, 49-54, P&L **$-75.50** on $892.50 risked (-8.5%). **Open:** 18 filled bets, $171.30 at risk. **Unfilled:** 0 of 121 orders.
 
 | game | team | trigger | orders | filled | W-L | risked | P&L | ROI | paper (Kalshi tight) ROI |
 |---|---|---|---|---|---|---|---|---|---|
@@ -17,8 +17,8 @@ _Updated 2026-12-13 19:55 UTC · exchange: **live** · real fills and settlement
 | 2026_12_LV_CLE | LV | Brock Bowers (inactive) | 10 | 10 | 7-3 | $96.23 | $+33.77 | +35.1% | +33.3% |
 | 2026_12_LV_CLE | CLE | Denzel Boston (inactive) | 10 | 10 | 0-10 | $96.80 | $-96.80 | -100.0% | -100.0% |
 | 2026_14_TEN_DET | DET | Jahmyr Gibbs (inactive) | 10 | 10 | 0-0 | $96.28 | $+0.00 | – | – |
-| 2026_14_TB_BAL | TB | Chris Godwin Jr. (inactive) | 10 | 10 | 0-1 | $90.06 | $-9.84 | -100.0% | – |
+| 2026_14_TB_BAL | TB | Chris Godwin Jr. (inactive) | 10 | 10 | 0-2 | $90.06 | $-15.03 | -100.0% | – |
 
-**By trigger kind** (inactive = game-day inactive list; ruled_out = ruled out after the final injury report): false_trigger: 6-6, $-19.83 on $115.83; inactive: 43-47, $-50.48 on $771.47
+**By trigger kind** (inactive = game-day inactive list; ruled_out = ruled out after the final injury report): false_trigger: 6-6, $-19.83 on $115.83; inactive: 43-48, $-55.67 on $776.67
 
 Paper column: the paper test's Kalshi strategy for the same trigger (take when spread ≤ 4¢), priced at its T-85 snapshot.
