@@ -209,5 +209,13 @@
  "2026_14_PIT_JAX": "no_trigger",
  "2026_15_SF_LAC": "graded",
  "2026_15_CHI_BUF": "no_trigger",
- "2026_15_SEA_PHI": "no_trigger"
+ "2026_15_SEA_PHI": "no_trigger",
+ "2026_15_ATL_WAS": "no_trigger",
+ "2026_15_BAL_PIT": "no_trigger",
+ "2026_15_CIN_CAR": "no_trigger",
+ "2026_15_CLE_NYG": "no_trigger",
+ "2026_15_IND_TEN": "no_trigger",
+ "2026_15_JAX_HOU": "no_trigger",
+ "2026_15_MIA_GB": "graded",
+ "2026_15_NO_TB": "no_trigger"
 }
