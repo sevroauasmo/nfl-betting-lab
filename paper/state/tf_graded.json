@@ -207,5 +207,7 @@
  "2026_14_LA_SF": "no_trigger",
  "2026_14_NYG_SEA": "no_trigger",
  "2026_14_PIT_JAX": "no_trigger",
- "2026_15_SF_LAC": "graded"
+ "2026_15_SF_LAC": "graded",
+ "2026_15_CHI_BUF": "no_trigger",
+ "2026_15_SEA_PHI": "no_trigger"
 }
