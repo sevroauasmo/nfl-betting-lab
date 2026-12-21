@@ -217,5 +217,9 @@
  "2026_15_IND_TEN": "no_trigger",
  "2026_15_JAX_HOU": "no_trigger",
  "2026_15_MIA_GB": "graded",
- "2026_15_NO_TB": "no_trigger"
+ "2026_15_NO_TB": "no_trigger",
+ "2026_15_DAL_LA": "no_trigger",
+ "2026_15_DEN_LV": "graded",
+ "2026_15_DET_MIN": "no_trigger",
+ "2026_15_NYJ_ARI": "no_trigger"
 }
