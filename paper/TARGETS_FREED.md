@@ -1,16 +1,16 @@
 # Paper test: surprise inactive -> teammates' receiving unders
 
-_Updated 2026-12-25 01:55 UTC. Prices snapshotted ~T-85 (after inactives); nothing is actually bet._
+_Updated 2026-12-25 15:00 UTC. Prices snapshotted ~T-85 (after inactives); nothing is actually bet._
 
-Games snapshotted: 225 (62 rebuilt after the fact from 1-minute Kalshi candles / odds history) · graded: 35 with a trigger, 189 without · pending: 0
+Games snapshotted: 225 (62 rebuilt after the fact from 1-minute Kalshi candles / odds history) · graded: 36 with a trigger, 189 without · pending: 0
 
 | strategy | bets | fills | win rate | staked (units) | P&L (units) | ROI |
 |---|---|---|---|---|---|---|
-| book_best | 412 | 412 | 56.3% | 412.0 | +27.58 | +6.7% |
-| exchange_best | 397 | 397 | 56.7% | 397.0 | +36.77 | +9.3% |
-| kalshi_rest_mid | 399 | 325 | 57.5% | 170.4 | +15.02 | +8.8% |
-| kalshi_take_all | 421 | 421 | 56.8% | 231.8 | +7.20 | +3.1% |
-| kalshi_take_tight | 412 | 412 | 57.0% | 226.2 | +8.82 | +3.9% |
-| novig | 369 | 369 | 56.4% | 369.0 | +31.21 | +8.5% |
+| book_best | 424 | 424 | 56.6% | 424.0 | +30.33 | +7.2% |
+| exchange_best | 409 | 409 | 57.0% | 409.0 | +40.08 | +9.8% |
+| kalshi_rest_mid | 411 | 337 | 57.6% | 176.6 | +15.80 | +8.9% |
+| kalshi_take_all | 433 | 433 | 56.8% | 238.3 | +7.68 | +3.2% |
+| kalshi_take_tight | 424 | 424 | 57.1% | 232.7 | +9.30 | +4.0% |
+| novig | 381 | 381 | 56.7% | 381.0 | +34.47 | +9.0% |
 
 Kalshi bets stake the contract cost, so ROI is per dollar risked. Book/exchange bets stake 1 unit at American odds.
