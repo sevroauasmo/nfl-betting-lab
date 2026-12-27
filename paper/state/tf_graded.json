@@ -226,5 +226,7 @@
  "2026_16_HOU_PHI": "graded",
  "2026_16_GB_CHI": "no_trigger",
  "2026_16_BUF_DEN": "no_trigger",
- "2026_16_LA_SEA": "no_trigger"
+ "2026_16_LA_SEA": "no_trigger",
+ "2026_16_CIN_IND": "graded",
+ "2026_16_WAS_MIN": "no_trigger"
 }
