@@ -228,5 +228,11 @@
  "2026_16_BUF_DEN": "no_trigger",
  "2026_16_LA_SEA": "no_trigger",
  "2026_16_CIN_IND": "graded",
- "2026_16_WAS_MIN": "no_trigger"
+ "2026_16_WAS_MIN": "no_trigger",
+ "2026_16_ARI_NO": "no_trigger",
+ "2026_16_CAR_PIT": "no_trigger",
+ "2026_16_CLE_BAL": "no_trigger",
+ "2026_16_LAC_MIA": "no_trigger",
+ "2026_16_NE_NYJ": "no_trigger",
+ "2026_16_TB_ATL": "no_trigger"
 }
